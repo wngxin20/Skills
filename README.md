@@ -1,4 +1,4 @@
-# Skill
+# Skills
 
 个人可复用 Agent / Antigravity Skills 仓库。  
 A collection of reusable Agent / Antigravity Skills.
